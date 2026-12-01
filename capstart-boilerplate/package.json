@@ -21,7 +21,7 @@
     "@capacitor/keyboard": "^9.0.0",
     "@capacitor/network": "^9.0.0",
     "@capacitor/push-notifications": "^9.0.0",
-    "@capacitor/share": "^8.0.1",
+    "@capacitor/share": "^9.0.0",
     "@capacitor/splash-screen": "^9.0.0",
     "@capgo/capacitor-native-navigation": "^8.0.20",
     "@capgo/capacitor-transitions": "^8.0.3",
