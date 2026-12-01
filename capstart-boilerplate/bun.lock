@@ -8,7 +8,7 @@
         "@capacitor/android": "^9.0.0",
         "@capacitor/core": "^9.0.0",
         "@capacitor/device": "^9.0.0",
-        "@capacitor/dialog": "^8.0.1",
+        "@capacitor/dialog": "^9.0.0",
         "@capacitor/ios": "^9.0.0",
         "@capacitor/keyboard": "^8.0.0",
         "@capacitor/network": "^8.0.1",
@@ -119,7 +119,7 @@
 
     "@capacitor/device": ["@capacitor/device@9.0.2", "", { "peerDependencies": { "@capacitor/core": ">=9.0.0" } }, "sha512-ZU73/pGhbzzxjVs9aR2z0x6tyCfYglV6YDEegvtQLv4s+jruohhOb5Kz2/KfPKoD5MrhRWdID4YFFPNPB9ZbuQ=="],
 
-    "@capacitor/dialog": ["@capacitor/dialog@8.0.1", "", { "peerDependencies": { "@capacitor/core": ">=8.0.0" } }, "sha512-Dq0mZBsd++7CvPvpD2gfbUB44k/zCoe5K9IgYmMImQ4Yphu4/MxLVpFDFAqSya011UBBTGPrUQGVacIW3jDNkw=="],
+    "@capacitor/dialog": ["@capacitor/dialog@9.0.2", "", { "peerDependencies": { "@capacitor/core": ">=9.0.0" } }, "sha512-Z19OpdMrAE+zogqj4zuBcvVjBUtVZoukQUiK7FiWMI4YIrTcy8AiLXurvUiejzNmNlVWAUKZumV8W5PhxQs3aw=="],
 
     "@capacitor/ios": ["@capacitor/ios@9.0.0", "", { "peerDependencies": { "@capacitor/core": "^9.0.0" } }, "sha512-7gpian5iCiUzWNDFbPDEr9Du7cyvgwLR1+bG2gbaow0hyscW1Smg0gihtFtyf4L2ojLy69+1wrgIJYa9RPzQ3Q=="],
 
