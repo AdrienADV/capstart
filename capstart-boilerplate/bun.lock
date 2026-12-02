@@ -16,7 +16,7 @@
         "@capacitor/share": "^9.0.0",
         "@capacitor/splash-screen": "^9.0.0",
         "@capgo/capacitor-native-navigation": "^9.0.0",
-        "@capgo/capacitor-transitions": "^8.0.3",
+        "@capgo/capacitor-transitions": "^9.0.0",
         "@supabase/supabase-js": "^2.95.3",
         "@tailwindcss/vite": "^4.1.18",
         "class-variance-authority": "^0.7.1",
@@ -135,7 +135,7 @@
 
     "@capgo/capacitor-native-navigation": ["@capgo/capacitor-native-navigation@9.0.0", "", { "peerDependencies": { "@capacitor/core": "^9.0.0" } }, "sha512-v8vx7smj3uO09cZuySanxH+mg/FcaQ8UH8sh/o8xXS/1DusdsbNnMF2WjeFSs0QoR2CxpHBvR6Kv5j407P5kOg=="],
 
-    "@capgo/capacitor-transitions": ["@capgo/capacitor-transitions@8.1.7", "", { "peerDependencies": { "@angular/core": ">=17.0.0", "react": ">=18.0.0", "react-dom": ">=18.0.0", "solid-js": ">=1.0.0", "svelte": ">=4.0.0", "vue": ">=3.0.0" }, "optionalPeers": ["@angular/core", "react", "react-dom", "solid-js", "svelte", "vue"] }, "sha512-0YJvNRs7uhIF6CedsJDH3EOh0CVwx4DOnuUds1tOBCCoktpKjhXUwTqF7QePBLZKupJMDrYNdSUZhqDNMRf47A=="],
+    "@capgo/capacitor-transitions": ["@capgo/capacitor-transitions@9.0.0", "", { "peerDependencies": { "react": ">=18.0.0", "react-dom": ">=18.0.0", "solid-js": ">=1.0.0", "svelte": ">=4.0.0", "vue": ">=3.0.0" }, "optionalPeers": ["react", "react-dom", "solid-js", "svelte", "vue"] }, "sha512-93+O5O1h/wssQ52IpL7MReccZZ/82DQfT5r/3YcbibL/bmMCUiE4MxxrfaqsODEwpGT71aApZHNEAVgZ9VQmfw=="],
 
     "@capgo/vite-capacitor": ["@capgo/vite-capacitor@0.1.1", "", { "peerDependencies": { "vite": ">=4.0.0" } }, "sha512-G+R1RUsk3okwXsLyScaAXOu5y5IL/9JezFEekcA6WheTFykz46yCzhWpsXoUnH1dl57iVDgFbhf3/9hTd/6PEg=="],
 
