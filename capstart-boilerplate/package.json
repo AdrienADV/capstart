@@ -23,7 +23,7 @@
     "@capacitor/push-notifications": "^9.0.0",
     "@capacitor/share": "^9.0.0",
     "@capacitor/splash-screen": "^9.0.0",
-    "@capgo/capacitor-native-navigation": "^8.0.20",
+    "@capgo/capacitor-native-navigation": "^9.0.0",
     "@capgo/capacitor-transitions": "^8.0.3",
     "@supabase/supabase-js": "^2.95.3",
     "@tailwindcss/vite": "^4.1.18",
